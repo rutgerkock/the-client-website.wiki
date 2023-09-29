@@ -7,8 +7,7 @@ Na het uitgekozen hebben welk project ik wilde doen, bRAiN, gingen we met onze s
 
  
 
-<img width="700px" src="[https://github.com/Lmikkers/the-client-website/assets/94455811/ec6455a9-7105-4019-95d1-a1941a718858">](https://github.com/Lmikkers/the-client-website/assets/94455811/ec6455a9-7105-4019-95d1-a1941a718858%22%3E)
-
+<img width="700px" src="https://github.com/Lmikkers/the-client-website/assets/94455811/ec6455a9-7105-4019-95d1-a1941a718858">
  
 
  
