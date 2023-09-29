@@ -13,6 +13,8 @@ Na het uitgekozen hebben welk project ik wilde doen, bRAiN, gingen we met onze s
  
 
 Na ons vooronderzoek gedaan te hebben, hadden we een debriefing met de opdrachtgever (Mees). Tijdens de debriefing was Rutger de notulist en na de debriefing gebruikte we dat om een debrief te maken.
+![image](https://github.com/rutgerkock/the-client-website/assets/114153177/df30d4b6-f13b-4598-8639-1d87683ea7aa)
+
 
  
 
