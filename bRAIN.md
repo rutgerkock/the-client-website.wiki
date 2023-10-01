@@ -61,3 +61,7 @@ De gebruiker komt naar deze pagina op het moment dat er interesse is, dit kan ee
 ![image](https://github.com/rutgerkock/the-client-website/assets/114153177/12675474-ddaa-48ec-b202-ce94f169964e)
 ![image](https://github.com/rutgerkock/the-client-website/assets/114153177/46e9a96d-8860-42b1-ac7a-b9075a6faa14)
 ![image](https://github.com/rutgerkock/the-client-website/assets/114153177/fedf37ae-5b0e-4782-817b-cf62f1c5d22b)
+
+V2:
+![image](https://github.com/rutgerkock/the-client-website/assets/114153177/1dbd8075-a68b-4abf-aa96-e4a8f6367b3d)
+
