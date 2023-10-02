@@ -64,4 +64,5 @@ V2:
 
 
 <img width="700px" src="https://github.com/rutgerkock/the-client-website/assets/114153177/1dbd8075-a68b-4abf-aa96-e4a8f6367b3d">
+<img width="700px" src="https://github.com/rutgerkock/the-client-website/assets/114153177/9cd6962c-ed61-41c9-9b74-11ad6854d3ae">
 
