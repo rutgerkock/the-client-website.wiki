@@ -55,13 +55,13 @@ De gebruiker komt naar deze pagina op het moment dat er interesse is, dit kan ee
 <img width="300px" src="https://github.com/rutgerkock/the-client-website/assets/114153177/a2e8e291-ed62-4130-90ae-540b47adbe7d">
 
 ## Figma
-![image](https://github.com/rutgerkock/the-client-website/assets/114153177/a751a882-1a6f-4a33-8d66-8a63ea642e90)
-![image](https://github.com/rutgerkock/the-client-website/assets/114153177/12675474-ddaa-48ec-b202-ce94f169964e)
-![image](https://github.com/rutgerkock/the-client-website/assets/114153177/46e9a96d-8860-42b1-ac7a-b9075a6faa14)
-![image](https://github.com/rutgerkock/the-client-website/assets/114153177/fedf37ae-5b0e-4782-817b-cf62f1c5d22b)
+<img width="300px" src="https://github.com/rutgerkock/the-client-website/assets/114153177/a751a882-1a6f-4a33-8d66-8a63ea642e90">
+<img width="300px" src="https://github.com/rutgerkock/the-client-website/assets/114153177/12675474-ddaa-48ec-b202-ce94f169964e">
+<img width="300px" src="https://github.com/rutgerkock/the-client-website/assets/114153177/46e9a96d-8860-42b1-ac7a-b9075a6faa14">
+<img width="300px" src="https://github.com/rutgerkock/the-client-website/assets/114153177/fedf37ae-5b0e-4782-817b-cf62f1c5d22b">
 
 V2:
 
 
-![image](https://github.com/rutgerkock/the-client-website/assets/114153177/1dbd8075-a68b-4abf-aa96-e4a8f6367b3d)
+<img width="700px" src="https://github.com/rutgerkock/the-client-website/assets/114153177/1dbd8075-a68b-4abf-aa96-e4a8f6367b3d">
 
