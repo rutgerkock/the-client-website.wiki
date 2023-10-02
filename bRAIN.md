@@ -50,11 +50,9 @@ De gebruiker komt naar deze pagina op het moment dat er interesse is, dit kan ee
 ## Ontwerpbeslissingen
 
 ## Schetsen
-![image](https://github.com/rutgerkock/the-client-website/assets/114153177/702dee7f-452f-4c50-90d2-541f7738a3f4)
-![image](https://github.com/rutgerkock/the-client-website/assets/114153177/55eabb1b-9e4c-4a34-b4be-eaddcd5da2e4)
-![image](https://github.com/rutgerkock/the-client-website/assets/114153177/a2e8e291-ed62-4130-90ae-540b47adbe7d)
-
-
+<img width="300px" src="https://github.com/rutgerkock/the-client-website/assets/114153177/702dee7f-452f-4c50-90d2-541f7738a3f4">
+<img width="300px" src="https://github.com/rutgerkock/the-client-website/assets/114153177/55eabb1b-9e4c-4a34-b4be-eaddcd5da2e4">
+<img width="300px" src="https://github.com/rutgerkock/the-client-website/assets/114153177/a2e8e291-ed62-4130-90ae-540b47adbe7d">
 
 ## Figma
 ![image](https://github.com/rutgerkock/the-client-website/assets/114153177/a751a882-1a6f-4a33-8d66-8a63ea642e90)
