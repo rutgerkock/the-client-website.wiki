@@ -1,7 +1,8 @@
+#Analyseren
+
 ## Debriefing
 Na het uitgekozen hebben welk project ik wilde doen, bRAiN, gingen we met onze squad een mindmap maken.
 
- 
 
 **Mindmap:**
 
@@ -46,7 +47,7 @@ De gebruiker komt naar deze pagina op het moment dat er interesse is, dit kan ee
 De gebruiker komt naar deze pagina op het moment dat er interesse is, dit kan een klant of potentiële investeerder zijn. Op de pagina kan de gebruiker scrollen, en komt gaandeweg achter wat het probleem is, en de oplossing die b-RAIN biedt, als de gebruiker onder aan de pagina is en zijn/haar interesse vergroot heeft, kan de gebruiker contact zoeken met b-RAIN.
 
  
-
+#Ontwerpen
 ## Ontwerpbeslissingen
 
 ## Schetsen
