@@ -48,8 +48,6 @@ De gebruiker komt naar deze pagina op het moment dat er interesse is, dit kan ee
 
  
 # Ontwerpen
-## Ontwerpbeslissingen
-
 ## Schetsen
 <img width="300px" src="https://github.com/rutgerkock/the-client-website/assets/114153177/702dee7f-452f-4c50-90d2-541f7738a3f4">
 <img width="300px" src="https://github.com/rutgerkock/the-client-website/assets/114153177/55eabb1b-9e4c-4a34-b4be-eaddcd5da2e4">
