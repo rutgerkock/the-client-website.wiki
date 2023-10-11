@@ -1,4 +1,6 @@
-**Welkom bij de wiki van het bRAIN project**
+**Welkom bij de wiki van het bRAIN project.
+Bezoek de pagina: https://rutgerkock.github.io/the-client-website/**
+
 
 
 # Analyseren
