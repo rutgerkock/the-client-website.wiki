@@ -1,6 +1,6 @@
 # Analyseren
 
-## Debriefing
+### Debriefing
 Na het uitgekozen hebben welk project ik wilde doen, bRAiN, gingen we met onze squad een mindmap maken.
 
 
@@ -31,7 +31,7 @@ Na ons vooronderzoek gedaan te hebben, hadden we een debriefing met de opdrachtg
 
  
 
-## User story
+### User story
 **User story 1**
 
  
