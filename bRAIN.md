@@ -67,3 +67,8 @@ V2:
 <img width="700px" src="https://github.com/rutgerkock/the-client-website/assets/114153177/1dbd8075-a68b-4abf-aa96-e4a8f6367b3d">
 <img width="700px" src="https://github.com/rutgerkock/the-client-website/assets/114153177/9cd6962c-ed61-41c9-9b74-11ad6854d3ae">
 
+# Bouwen
+Na het ontwerpen was het tijd om te beginnen met coderen. Ik heb eerst in HTML een frame opgezet, met alle inhoud van de pagina, om deze vervolgens met css een plekje en opmaak te geven. Tijdens het bouwen liep ik tegen verschillende problemen aan, voornamelijk met de opbouw en de functionaliteit op verschillende apparaten, maar ben hier uiteindelijk met hulp van docenten/mede-studenten uitgekomen.
+
+# Testen
+Testen bestond vooral uit kijken hoe dingen werkte op verschillende apparaten. Ik had de fout gemaakt te beginnen met een desktop pagina, waardoor ik wat langer bezig was met de media queries, maar ben hier uiteindelijk uitgekomen. Ook bleek dat de pagina op verschillende browsers anders reageerde, dat heb ik toen ook verholpen. Ook heb ik aan de hand van issues bepaalde dingen in de code en op de pagina zelf gefixt.
