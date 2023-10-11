@@ -1,6 +1,5 @@
 **Welkom bij de wiki van het bRAIN project.
-
-
+<br>
 Bezoek de pagina: https://rutgerkock.github.io/the-client-website/**
 
 
