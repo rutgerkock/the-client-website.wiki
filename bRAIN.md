@@ -76,3 +76,8 @@ Na het ontwerpen was het tijd om te beginnen met coderen. Ik heb eerst in HTML e
 
 # Testen
 Testen bestond vooral uit kijken hoe dingen werkte op verschillende apparaten. Ik had de fout gemaakt te beginnen met een desktop pagina, waardoor ik wat langer bezig was met de media queries, maar ben hier uiteindelijk uitgekomen. Ook bleek dat de pagina op verschillende browsers anders reageerde, dat heb ik toen ook verholpen. Ook heb ik aan de hand van issues bepaalde dingen in de code en op de pagina zelf gefixt.
+
+
+# Testen
+### Mees:
+Mijn form moest ook daadwerkelijk ergens mailtjes naar sturen. Ook zou ik in mijn figuren de focus meer moeten  
