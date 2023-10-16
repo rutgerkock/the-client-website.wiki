@@ -80,4 +80,4 @@ Testen bestond vooral uit kijken hoe dingen werkte op verschillende apparaten. I
 
 # Testen
 ### Mees:
-Mijn form moest ook daadwerkelijk ergens mailtjes naar sturen. Ook zou ik in mijn figuren de focus meer moeten leggen op wateroverlast en misschien een animatie rondom de app.
+Mijn form moest ook daadwerkelijk ergens mailtjes naar sturen. Ook zou ik in mijn figuren de focus meer moeten leggen op wateroverlast en misschien een animatie rondom de app. Verder erg tevreden
